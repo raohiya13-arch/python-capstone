@@ -1,0 +1,12 @@
+LIBRARY USAGE INSIGHTS
+========================================
+Records analysed: 208 loans (6 duplicates removed, 5 missing member types and 4 missing fines repaired).
+
+1. Most-borrowed genre: Programming (41 loans). Least-borrowed: History.
+2. Top 5 most-borrowed books: Automate the Boring Stuff (10), Machine Learning Yearning (8), Web Development Guide (8), Malgudi Days (8), 1984 (7).
+3. 55 of 200 returned books were late (27.5%).
+4. Late-return rate by member type: Faculty 12.7%, Student 34.3%.
+5. Late books were kept 10.1 days too long on average (median 8, std 7.0, worst case 25 days; 90% were within 21 days).
+6. Total fines: Rs.996; average fine per late return Rs.18.1. Highest fine month: 2026-10 (Rs.230).
+
+Suggestions: stock more copies of the top genre, send reminders 2 days before the due date, and focus reminders on the member group with the higher late rate.

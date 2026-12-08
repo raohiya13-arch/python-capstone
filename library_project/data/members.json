@@ -1,0 +1,282 @@
+[
+  {
+    "member_id": "M001",
+    "name": "Kabir Gupta",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M002",
+    "name": "Vivaan Joshi",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M003",
+    "name": "Riya Verma",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M004",
+    "name": "Kunal Singh",
+    "member_type": "Student",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M005",
+    "name": "Vivaan Rao",
+    "member_type": "Student",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M006",
+    "name": "Aarav Nair",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M007",
+    "name": "Dev Yadav",
+    "member_type": "Student",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M008",
+    "name": "Kunal Singh",
+    "member_type": "Student",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M009",
+    "name": "Tanvi Singh",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M010",
+    "name": "Aditya Kapoor",
+    "member_type": "Student",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M011",
+    "name": "Kunal Sharma",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M012",
+    "name": "Ananya Mehta",
+    "member_type": "Student",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M013",
+    "name": "Pooja Nair",
+    "member_type": "Student",
+    "department": "Civil",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M014",
+    "name": "Diya Singh",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M015",
+    "name": "Kabir Singh",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M016",
+    "name": "Ishita Rao",
+    "member_type": "Student",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M017",
+    "name": "Ishita Mehta",
+    "member_type": "Student",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M018",
+    "name": "Dev Singh",
+    "member_type": "Student",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M019",
+    "name": "Pooja Kapoor",
+    "member_type": "Student",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M020",
+    "name": "Simran Singh",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M021",
+    "name": "Dev Kapoor",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M022",
+    "name": "Kunal Gupta",
+    "member_type": "Student",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M023",
+    "name": "Ananya Gupta",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M024",
+    "name": "Riya Singh",
+    "member_type": "Student",
+    "department": "Civil",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M025",
+    "name": "Ananya Sharma",
+    "member_type": "Student",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M026",
+    "name": "Diya Yadav",
+    "member_type": "Student",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M027",
+    "name": "Dev Joshi",
+    "member_type": "Student",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M028",
+    "name": "Diya Gupta",
+    "member_type": "Student",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M029",
+    "name": "Arjun Sharma",
+    "member_type": "Faculty",
+    "department": "Civil",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M030",
+    "name": "Kavya Sharma",
+    "member_type": "Faculty",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M031",
+    "name": "Riya Joshi",
+    "member_type": "Faculty",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M032",
+    "name": "Vivaan Yadav",
+    "member_type": "Faculty",
+    "department": "ECE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M033",
+    "name": "Tanvi Sharma",
+    "member_type": "Faculty",
+    "department": "CSE",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M034",
+    "name": "Vivaan Yadav",
+    "member_type": "Faculty",
+    "department": "Physics",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M035",
+    "name": "Ishita Verma",
+    "member_type": "Faculty",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M036",
+    "name": "Dev Mehta",
+    "member_type": "Faculty",
+    "department": "Maths",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M037",
+    "name": "Kabir Rao",
+    "member_type": "Faculty",
+    "department": "Civil",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M038",
+    "name": "Riya Verma",
+    "member_type": "Faculty",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M039",
+    "name": "Aarav Singh",
+    "member_type": "Faculty",
+    "department": "Mechanical",
+    "fines_due": 0
+  },
+  {
+    "member_id": "M040",
+    "name": "Arjun Kapoor",
+    "member_type": "Faculty",
+    "department": "CSE",
+    "fines_due": 0
+  }
+]
